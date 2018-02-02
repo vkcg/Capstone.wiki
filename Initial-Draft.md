@@ -92,8 +92,7 @@ Training : $1.12/hr
 
 Hosting : $0.065/hr
 
-Advantages:
-Disadvantages:
+Advantages/Disadvantages:
 1. It provides jupyter notebook.
 1. Facilitates running self-written methods.
 1. Integration with deep learning libraries – TensorFlow, MXNet.
@@ -163,3 +162,59 @@ Tableau
 Weka
 
 GraphLab
+
+| Python  | R |
+| ------------- | ------------- |
+| steep learning curve at the start. Advanced code learning becomes easy after knowing basics.  | learning curve low and gradual.  |
+| if need to be used with web apps.  | allows standalone computing.  |
+| can be used as a full-fledged programming language for development purposes.  |  can be used for exploratory work |
+| for data analysis. Use NumPy and pandas.  | can be used for basic data analysis. For big data sets, we can use dplyr, data.table packages.  |
+| R is slow to provide results.  | Efficient in performance.  |
+| More user-friendly Visualization.  | Visualizations are more convoluted.  |
+| Finding appropriate packages is a task.  | Data Analysis tools are limited  |
+| **Library repository:** PyPi  | **Package repository:** CRAN  |
+| **IDEs:** Spyder, IPython Notebook, Rodeo, Anaconda.  | **IDE:** RStudio.  |
+| RPy2 allows integration of R packages.  | rPython package allows integration of Python packages.  |
+<table>
+ <tr>
+  <th colspan="2">Python Libraries</th>
+ </tr>
+ <tr>
+  <td>pandas</td>
+  <td>data manipulation</td>
+ </tr>
+ <tr>
+  <td>SciPy/ NumPy</td>
+  <td>scientific computing</td>
+ </tr>
+ <tr>
+  <td>scikit-learn</td>
+  <td>machine learning methods</td>
+ </tr>
+ <tr>
+  <td>matplotlib</td>
+  <td>graphics</td>
+ </tr>
+ <tr>
+  <td>statsmodels</td>
+  <td>explore data, estimate statistical models, perform statistical tests, unit tests</td>
+ </tr>
+</table>
+
+<table>
+ <tr>
+  <th colspan="2">R Packages</th>
+ </tr>
+ <tr>
+  <td>dplyr, plyr,data.table</td>
+  <td>manipulate data</td>
+ </tr>
+ <tr>
+  <td>ggvis, lattice, ggplot2</td>
+  <td>visualize data</td>
+ </tr>
+ <tr>
+  <td>caret</td>
+  <td>machine learning</td>
+ </tr>
+</table>
