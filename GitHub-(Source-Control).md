@@ -65,4 +65,4 @@ The GitHub Projects provides two templates to quickly set up a new project board
  </tr>
 </table>
 <br/>
-<p>You can also start from scratch with a completely blank projevt board. You can add coloumns and configure automation settings yourself/</p>
+<p>You can also start from scratch with a completely blank projevt board. You can add coloumns and configure automation settings yourself.</p>
