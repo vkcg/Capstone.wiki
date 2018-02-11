@@ -57,12 +57,12 @@ The GitHub Projects provides two templates to quickly set up a new project board
  </tr>
  <tr>
   <td>Basic kanban</td>
-  <td>Create a board with coloumns for To do, In progress, and Done</td>
+  <td>Create a board with columns for To do, In progress, and Done</td>
  </tr>
  <tr>
   <td>Automated kanban</td>
-  <td>Create a board with triggers to automatically move cards across To do, In progress, and Done coloumns</td>
+  <td>Create a board with triggers to automatically move cards across To do, In progress, and Done columns</td>
  </tr>
 </table>
 <br/>
-<p>You can also start from scratch with a completely blank projevt board. You can add coloumns and configure automation settings yourself.</p>
+<p>You can also start from scratch with a completely blank project board. You can add columns and configure automation settings yourself.</p>
